@@ -1,4 +1,4 @@
-# Contact
+# Creation
 ![Phone contact](https://i.imgur.com/8UU5KKW.png)  
 If you check the `Phone` checkbox, it will add the contact to your in game phone.  
 A contact must at least contain a name and a shortcut to press (**unless you use a menu**).
