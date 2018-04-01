@@ -1,3 +1,5 @@
+*Tips: In Profile Editor, hover the different fields names with your mouse cursor to show some help.*  
+
 ![Main window](https://i.imgur.com/Q54vwJc.png)
 
 Here is the main part.  
