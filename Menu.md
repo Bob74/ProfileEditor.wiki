@@ -1,8 +1,7 @@
-# Menu
 ![Menu creation](https://i.imgur.com/qB2WQCw.png)  
 If you check the `Menu` checkbox, the menu will open when you will select the phone contact in game (**instead of pressing the contact shortcut**).
 
-## Creation
+# Creation
 ![Add your first menu item](https://i.imgur.com/fWx0iyn.png)  
 To add items to the menu, just right click on `Menu` in the main frame.  
 
