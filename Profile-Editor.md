@@ -1,3 +1,0 @@
-# Startup screen
-
-# Main window
